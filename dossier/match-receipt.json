@@ -1,0 +1,1383 @@
+{
+  "schema": "grok.anatomy-match/v1",
+  "write_root": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2",
+  "handoff_bytes": 50680,
+  "handoff_sha256": "4b1d78b2372322b26577e9a8bbcad642b0379df1d227b1d1a3299272ba19f6ec",
+  "checked_at": "2026-11-29T23:11:29.589976+00:00",
+  "claimed": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\marrow.py",
+      "bytes": 4397,
+      "sha256": "3b086fa1dad4c9d11ed0eeedb495fc04f9141a21065ae41af95ae6d6f7562f6b",
+      "claimed": "3b086fa1dad4c9d11ed0eeedb495fc04f9141a21065ae41af95ae6d6f7562f6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\marrow_semantics.py",
+      "bytes": 5894,
+      "sha256": "f2e9a34e96a974ecee8b8a8dc86fbfe95964f92cbf60e5bcd2f1b7ccdf999829",
+      "claimed": "f2e9a34e96a974ecee8b8a8dc86fbfe95964f92cbf60e5bcd2f1b7ccdf999829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\direct_pick.py",
+      "bytes": 7090,
+      "sha256": "e13e4c982a33dd322efc035341111efa0699652b2cf3c0535ce8d6ae955a2b6e",
+      "claimed": "e13e4c982a33dd322efc035341111efa0699652b2cf3c0535ce8d6ae955a2b6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\marrow_release.py",
+      "bytes": 7971,
+      "sha256": "b451b703985750632722c57887681fef7133afdd60c79768a7a54263e8bdc9cf",
+      "claimed": "b451b703985750632722c57887681fef7133afdd60c79768a7a54263e8bdc9cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\author.py",
+      "bytes": 8207,
+      "sha256": "53f57ab784d30a401494214f424adb4c3e37219d394bed0dd9c72f319fffc7d5",
+      "claimed": "53f57ab784d30a401494214f424adb4c3e37219d394bed0dd9c72f319fffc7d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\bones.py",
+      "bytes": 6123,
+      "sha256": "0da62a1afa3400bb4530f4259615a5f9440718e9f41a89df26ef3d22d5ffca31",
+      "claimed": "0da62a1afa3400bb4530f4259615a5f9440718e9f41a89df26ef3d22d5ffca31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\motion.py",
+      "bytes": 5113,
+      "sha256": "1cba8f6c41fa56a2d1f7ab31320bf6ef0f5c16cbe99e603dbc5d567f5a595fdf",
+      "claimed": "1cba8f6c41fa56a2d1f7ab31320bf6ef0f5c16cbe99e603dbc5d567f5a595fdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native_pipeline.py",
+      "bytes": 17051,
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "claimed": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\physical.py",
+      "bytes": 14032,
+      "sha256": "0f2edba7355892f963200d75370db4d6c895b728ad3aacedc75c82d546dd1b90",
+      "claimed": "0f2edba7355892f963200d75370db4d6c895b728ad3aacedc75c82d546dd1b90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\semantics.py",
+      "bytes": 12888,
+      "sha256": "dc48ed563f0cb486319f8d1ce5c21b1b48ad9ed9b52137b76d41f1a15446e594",
+      "claimed": "dc48ed563f0cb486319f8d1ce5c21b1b48ad9ed9b52137b76d41f1a15446e594"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\release.py",
+      "bytes": 10324,
+      "sha256": "3a0823a77edfde1403d7114d3aaf608a92b399346ae610d4d588a98a8239a28f",
+      "claimed": "3a0823a77edfde1403d7114d3aaf608a92b399346ae610d4d588a98a8239a28f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\canonical-pack.vibe",
+      "bytes": 6390,
+      "sha256": "ce677f19e991dedd6ccd600cff37ab046c89a01bd5179c664ad2e3989c1c496b",
+      "claimed": "ce677f19e991dedd6ccd600cff37ab046c89a01bd5179c664ad2e3989c1c496b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\direct-primary-cut-replay.json",
+      "bytes": 2384,
+      "sha256": "38a9dfb799bd976033d31372800ebe6df3b57b3b2f50216922c2da5b9375f903",
+      "claimed": "38a9dfb799bd976033d31372800ebe6df3b57b3b2f50216922c2da5b9375f903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\element.compile.log",
+      "bytes": 873,
+      "sha256": "e601b406963e843952c649da4cf351ddb8cfa0d67292c30e38033b037086a281",
+      "claimed": "e601b406963e843952c649da4cf351ddb8cfa0d67292c30e38033b037086a281"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\element.n3",
+      "bytes": 26672,
+      "sha256": "e68d7bebf357768594e69d2220a7c0564c26fb8e7faef55194a6b03cbca0e83d",
+      "claimed": "e68d7bebf357768594e69d2220a7c0564c26fb8e7faef55194a6b03cbca0e83d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\element.q42",
+      "bytes": 9454,
+      "sha256": "7d5bdedc05fb50030584db1e246f8ddeb026a74f13b861185ff368013b3c9e62",
+      "claimed": "7d5bdedc05fb50030584db1e246f8ddeb026a74f13b861185ff368013b3c9e62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\element.shacl.ttl",
+      "bytes": 1428,
+      "sha256": "75a08763a322a737c54d6983dc323e42db868065c319f9a45e7b0b9ff3b122c1",
+      "claimed": "75a08763a322a737c54d6983dc323e42db868065c319f9a45e7b0b9ff3b122c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\element.shex",
+      "bytes": 551,
+      "sha256": "21366dc0ce8a2a30cb6c2c979c149654a1582a48aaa497ceddf308b56a076bf6",
+      "claimed": "21366dc0ce8a2a30cb6c2c979c149654a1582a48aaa497ceddf308b56a076bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.compile.log",
+      "bytes": 1140,
+      "sha256": "27387ac1870580cba3a6d48be665882dfd60ea27a70776183b7fff34b00fc145",
+      "claimed": "27387ac1870580cba3a6d48be665882dfd60ea27a70776183b7fff34b00fc145"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.hmc",
+      "bytes": 19953023,
+      "sha256": "81a9d40006d50b7047d1cbbe15eda397a9646d29f9398866a07fcd26c972aa92",
+      "claimed": "81a9d40006d50b7047d1cbbe15eda397a9646d29f9398866a07fcd26c972aa92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.html",
+      "bytes": 20102478,
+      "sha256": "784c06ffd595821310c4f27a080582d7550dcf9431effab74ecca97a5132887c",
+      "claimed": "784c06ffd595821310c4f27a080582d7550dcf9431effab74ecca97a5132887c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 9454,
+      "sha256": "43c2619d4fa3f491c2668a12c101e2a9a5be96cdbaac7a5a8d458a0eb060f108",
+      "claimed": "43c2619d4fa3f491c2668a12c101e2a9a5be96cdbaac7a5a8d458a0eb060f108"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\field-signed-proof.json",
+      "bytes": 38877,
+      "sha256": "a6348037371c950defd2d94960f97009a296ba95ad798dbaad26a4ad37103e04",
+      "claimed": "a6348037371c950defd2d94960f97009a296ba95ad798dbaad26a4ad37103e04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\manifest.q42.yaml",
+      "bytes": 1845,
+      "sha256": "43c66fb64a744774f92bd8a6e27e45617f82c288e3e446d0373f7a6c2b1d23b2",
+      "claimed": "43c66fb64a744774f92bd8a6e27e45617f82c288e3e446d0373f7a6c2b1d23b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\native-model-validation.json",
+      "bytes": 3806,
+      "sha256": "070d0ef80a9f040ceacdc142b65725e1155bec7956f906a408970f9ef13c3f92",
+      "claimed": "070d0ef80a9f040ceacdc142b65725e1155bec7956f906a408970f9ef13c3f92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\native-vault-readback.json",
+      "bytes": 10095,
+      "sha256": "e65466a400c5d867414650084dc708046a13b5523f13f46357b9fecb27683a33",
+      "claimed": "e65466a400c5d867414650084dc708046a13b5523f13f46357b9fecb27683a33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\native-verify.json",
+      "bytes": 6090,
+      "sha256": "25bab8725006107bcadc88814f7031cfd84035d22854b35d386f286947e072ba",
+      "claimed": "25bab8725006107bcadc88814f7031cfd84035d22854b35d386f286947e072ba"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\pack.log",
+      "bytes": 648,
+      "sha256": "33032783cd49a2392d9b96d32b37d5b26f2611154278a5c16ef6f54d678c14fe",
+      "claimed": "33032783cd49a2392d9b96d32b37d5b26f2611154278a5c16ef6f54d678c14fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\parameter-ledger.json",
+      "bytes": 2172,
+      "sha256": "e4034c42d92d11f38fdd3a805fdc914dcd7f971aebebb2e5e8a1195c42891c99",
+      "claimed": "e4034c42d92d11f38fdd3a805fdc914dcd7f971aebebb2e5e8a1195c42891c99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview.log",
+      "bytes": 137,
+      "sha256": "9460df6f7acf74ba7ee6bb66b9ade15a00024fd71d9040642f2094130dda62e8",
+      "claimed": "9460df6f7acf74ba7ee6bb66b9ade15a00024fd71d9040642f2094130dda62e8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\primary-rig-bone-metadata.json",
+      "bytes": 3344,
+      "sha256": "713366c6f8657a4987de86bddcef3ac6dba041593721904e4be7460d6d7ef567",
+      "claimed": "713366c6f8657a4987de86bddcef3ac6dba041593721904e4be7460d6d7ef567"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\source-register.json",
+      "bytes": 4581,
+      "sha256": "78d9787ee91062a763f7e97fb03cce7682477575824ad556db83abc3966baf50",
+      "claimed": "78d9787ee91062a763f7e97fb03cce7682477575824ad556db83abc3966baf50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\species.md",
+      "bytes": 2305,
+      "sha256": "ffdd0b63e557ba75f50f65ce28a9c5f1d54c70353777edf179fc98aa08d812de",
+      "claimed": "ffdd0b63e557ba75f50f65ce28a9c5f1d54c70353777edf179fc98aa08d812de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict-members.json",
+      "bytes": 13551,
+      "sha256": "6f33a4f9019f83a31297ddf007a6d4e6794b9900132dec086e94bc351ff07d54",
+      "claimed": "6f33a4f9019f83a31297ddf007a6d4e6794b9900132dec086e94bc351ff07d54"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict.log",
+      "bytes": 455,
+      "sha256": "a9dcf7640a99f0489d83b4a08dd1097ab9948aeeb30d03185e24e384a962bac1",
+      "claimed": "a9dcf7640a99f0489d83b4a08dd1097ab9948aeeb30d03185e24e384a962bac1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\target-review-inputs.json",
+      "bytes": 14366,
+      "sha256": "3113f9cdbabbf0b34d39b28a090aca31b47b1346d1e21ca370a7104f1f6afed8",
+      "claimed": "3113f9cdbabbf0b34d39b28a090aca31b47b1346d1e21ca370a7104f1f6afed8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\element.n3",
+      "bytes": 26672,
+      "sha256": "e68d7bebf357768594e69d2220a7c0564c26fb8e7faef55194a6b03cbca0e83d",
+      "claimed": "e68d7bebf357768594e69d2220a7c0564c26fb8e7faef55194a6b03cbca0e83d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\element.q42",
+      "bytes": 9454,
+      "sha256": "7d5bdedc05fb50030584db1e246f8ddeb026a74f13b861185ff368013b3c9e62",
+      "claimed": "7d5bdedc05fb50030584db1e246f8ddeb026a74f13b861185ff368013b3c9e62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\element.shacl.ttl",
+      "bytes": 1428,
+      "sha256": "75a08763a322a737c54d6983dc323e42db868065c319f9a45e7b0b9ff3b122c1",
+      "claimed": "75a08763a322a737c54d6983dc323e42db868065c319f9a45e7b0b9ff3b122c1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\element.shex",
+      "bytes": 551,
+      "sha256": "21366dc0ce8a2a30cb6c2c979c149654a1582a48aaa497ceddf308b56a076bf6",
+      "claimed": "21366dc0ce8a2a30cb6c2c979c149654a1582a48aaa497ceddf308b56a076bf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "833edfff394549c159a391cab38fd0d7d1dcf76d3a638fe10924200d08762e63",
+      "claimed": "833edfff394549c159a391cab38fd0d7d1dcf76d3a638fe10924200d08762e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 9454,
+      "sha256": "43c2619d4fa3f491c2668a12c101e2a9a5be96cdbaac7a5a8d458a0eb060f108",
+      "claimed": "43c2619d4fa3f491c2668a12c101e2a9a5be96cdbaac7a5a8d458a0eb060f108"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.sdfb",
+      "bytes": 259264,
+      "sha256": "365b618ed68bdbab3cf363f685c8b4301c9b631d8628b0c455ded2aa4a3e689b",
+      "claimed": "365b618ed68bdbab3cf363f685c8b4301c9b631d8628b0c455ded2aa4a3e689b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\field-signed-proof.json",
+      "bytes": 38877,
+      "sha256": "a6348037371c950defd2d94960f97009a296ba95ad798dbaad26a4ad37103e04",
+      "claimed": "a6348037371c950defd2d94960f97009a296ba95ad798dbaad26a4ad37103e04"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\manifest.q42.yaml",
+      "bytes": 1845,
+      "sha256": "43c66fb64a744774f92bd8a6e27e45617f82c288e3e446d0373f7a6c2b1d23b2",
+      "claimed": "43c66fb64a744774f92bd8a6e27e45617f82c288e3e446d0373f7a6c2b1d23b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\native-vault-readback.json",
+      "bytes": 10095,
+      "sha256": "e65466a400c5d867414650084dc708046a13b5523f13f46357b9fecb27683a33",
+      "claimed": "e65466a400c5d867414650084dc708046a13b5523f13f46357b9fecb27683a33"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\source-register.json",
+      "bytes": 4581,
+      "sha256": "78d9787ee91062a763f7e97fb03cce7682477575824ad556db83abc3966baf50",
+      "claimed": "78d9787ee91062a763f7e97fb03cce7682477575824ad556db83abc3966baf50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\spatial-rules.n3",
+      "bytes": 429,
+      "sha256": "1d90ba0d79e18658aa417e888a3d7ff63985e0a1922deebb5604c69e6d768f42",
+      "claimed": "1d90ba0d79e18658aa417e888a3d7ff63985e0a1922deebb5604c69e6d768f42"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\species.md",
+      "bytes": 2305,
+      "sha256": "ffdd0b63e557ba75f50f65ce28a9c5f1d54c70353777edf179fc98aa08d812de",
+      "claimed": "ffdd0b63e557ba75f50f65ce28a9c5f1d54c70353777edf179fc98aa08d812de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview\\front-view-assumed.png",
+      "bytes": 297619,
+      "sha256": "1540d81c3db5b3a38f9d59f1f105cb8ce2389b36af6be5277519df3fed135f0a",
+      "claimed": "1540d81c3db5b3a38f9d59f1f105cb8ce2389b36af6be5277519df3fed135f0a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview\\index.html",
+      "bytes": 1038480,
+      "sha256": "3147692958bf3832c04d45b79b7a2d4763f70ef99ceb0b268fb4d16782ccc9fe",
+      "claimed": "3147692958bf3832c04d45b79b7a2d4763f70ef99ceb0b268fb4d16782ccc9fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview\\review-receipt.json",
+      "bytes": 4023,
+      "sha256": "1e0e0d5db839554ff247759139516eec53c204848050c14b3d7c4fa2c89fb622",
+      "claimed": "1e0e0d5db839554ff247759139516eec53c204848050c14b3d7c4fa2c89fb622"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview\\side-view-assumed.png",
+      "bytes": 179332,
+      "sha256": "ab3ea4b3901576d8ac59d8470ebced2be8c10c9ae5df40a69fe32450c6465561",
+      "claimed": "ab3ea4b3901576d8ac59d8470ebced2be8c10c9ae5df40a69fe32450c6465561"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\preview\\three-quarter-view-assumed.png",
+      "bytes": 284547,
+      "sha256": "14b59b019820b6d8308a22d8994249a65deec01e11863fcc521ff8061c8edc18",
+      "claimed": "14b59b019820b6d8308a22d8994249a65deec01e11863fcc521ff8061c8edc18"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.hmc",
+      "bytes": 19953023,
+      "sha256": "81a9d40006d50b7047d1cbbe15eda397a9646d29f9398866a07fcd26c972aa92",
+      "claimed": "81a9d40006d50b7047d1cbbe15eda397a9646d29f9398866a07fcd26c972aa92"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\anatomy\\all-bones.10d",
+      "bytes": 205888,
+      "sha256": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de",
+      "claimed": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\anatomy\\clavicle.10d",
+      "bytes": 34240,
+      "sha256": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15",
+      "claimed": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\anatomy\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7",
+      "claimed": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\anatomy\\scapula.10d",
+      "bytes": 86464,
+      "sha256": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f",
+      "claimed": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\author.py",
+      "bytes": 8207,
+      "sha256": "53f57ab784d30a401494214f424adb4c3e37219d394bed0dd9c72f319fffc7d5",
+      "claimed": "53f57ab784d30a401494214f424adb4c3e37219d394bed0dd9c72f319fffc7d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\bones.py",
+      "bytes": 6123,
+      "sha256": "0da62a1afa3400bb4530f4259615a5f9440718e9f41a89df26ef3d22d5ffca31",
+      "claimed": "0da62a1afa3400bb4530f4259615a5f9440718e9f41a89df26ef3d22d5ffca31"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\crossings.py",
+      "bytes": 5143,
+      "sha256": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc",
+      "claimed": "b03b5010f91c06441f8d211bb60d3c309e8bb4522d5b70e968e336ecdb0b9abc"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\direct_pick.py",
+      "bytes": 7090,
+      "sha256": "e13e4c982a33dd322efc035341111efa0699652b2cf3c0535ce8d6ae955a2b6e",
+      "claimed": "e13e4c982a33dd322efc035341111efa0699652b2cf3c0535ce8d6ae955a2b6e"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\marrow.py",
+      "bytes": 4397,
+      "sha256": "3b086fa1dad4c9d11ed0eeedb495fc04f9141a21065ae41af95ae6d6f7562f6b",
+      "claimed": "3b086fa1dad4c9d11ed0eeedb495fc04f9141a21065ae41af95ae6d6f7562f6b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\marrow_release.py",
+      "bytes": 7971,
+      "sha256": "b451b703985750632722c57887681fef7133afdd60c79768a7a54263e8bdc9cf",
+      "claimed": "b451b703985750632722c57887681fef7133afdd60c79768a7a54263e8bdc9cf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\marrow_semantics.py",
+      "bytes": 5894,
+      "sha256": "f2e9a34e96a974ecee8b8a8dc86fbfe95964f92cbf60e5bcd2f1b7ccdf999829",
+      "claimed": "f2e9a34e96a974ecee8b8a8dc86fbfe95964f92cbf60e5bcd2f1b7ccdf999829"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\motion.py",
+      "bytes": 5113,
+      "sha256": "1cba8f6c41fa56a2d1f7ab31320bf6ef0f5c16cbe99e603dbc5d567f5a595fdf",
+      "claimed": "1cba8f6c41fa56a2d1f7ab31320bf6ef0f5c16cbe99e603dbc5d567f5a595fdf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-arch-window.vibe",
+      "bytes": 231380,
+      "sha256": "7defe7f6d2d7e5b44893ac325af5ffdab03d2d667de8e2534d5065c195ad43d5",
+      "claimed": "7defe7f6d2d7e5b44893ac325af5ffdab03d2d667de8e2534d5065c195ad43d5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-arch.vibe",
+      "bytes": 376826,
+      "sha256": "0b42188442f5ca2bedb246007fb1111e7bdce428f8988d8c2a36c2c51ead03d2",
+      "claimed": "0b42188442f5ca2bedb246007fb1111e7bdce428f8988d8c2a36c2c51ead03d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-direct-primary-amended.vibe",
+      "bytes": 428,
+      "sha256": "427b98cd3528b8353d5f6e173d5360025e4b51dea80e561e07d926bc954ac72c",
+      "claimed": "427b98cd3528b8353d5f6e173d5360025e4b51dea80e561e07d926bc954ac72c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-geometry.vibe",
+      "bytes": 378840,
+      "sha256": "ce32fbf1025880cc1c53ad2acb7263903008cbfa393ef9e6fb01fcf2682c1903",
+      "claimed": "ce32fbf1025880cc1c53ad2acb7263903008cbfa393ef9e6fb01fcf2682c1903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-marrow-primary-regenerated.vibe",
+      "bytes": 380803,
+      "sha256": "5e6f04fe5cb07e6ce6617248cc3aae20221c1b5cdea27e7de5aa786c95bb8b21",
+      "claimed": "5e6f04fe5cb07e6ce6617248cc3aae20221c1b5cdea27e7de5aa786c95bb8b21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-medulla.vibe",
+      "bytes": 166893,
+      "sha256": "064e5ff7e720a85d581a25f0ff55bbc7a133e150c8d21fb674b9570178f1fab3",
+      "claimed": "064e5ff7e720a85d581a25f0ff55bbc7a133e150c8d21fb674b9570178f1fab3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-pose-early-elevation.vibe",
+      "bytes": 430136,
+      "sha256": "82122770c99e3ef71169999e82ed0a22438837f8c1a1e37a885d80b534be816a",
+      "claimed": "82122770c99e3ef71169999e82ed0a22438837f8c1a1e37a885d80b534be816a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-pose-later-elevation.vibe",
+      "bytes": 430139,
+      "sha256": "44ee4aeb7e050090642d325b0c8df5a5d7c0dbeb66d54f85fc979e5d20b3c881",
+      "claimed": "44ee4aeb7e050090642d325b0c8df5a5d7c0dbeb66d54f85fc979e5d20b3c881"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native-primary.vibe",
+      "bytes": 381505,
+      "sha256": "13ccaa9626dbf2419a19a7c8f498e85347e0dc846c779ee0ea36f0389d6a4eb5",
+      "claimed": "13ccaa9626dbf2419a19a7c8f498e85347e0dc846c779ee0ea36f0389d6a4eb5"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\native_pipeline.py",
+      "bytes": 17051,
+      "sha256": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772",
+      "claimed": "ecba4cfdb43a3b7478eaecd3c8e32dc94d1c581efd6b5fc635aa9305652f9772"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\physical.py",
+      "bytes": 14032,
+      "sha256": "0f2edba7355892f963200d75370db4d6c895b728ad3aacedc75c82d546dd1b90",
+      "claimed": "0f2edba7355892f963200d75370db4d6c895b728ad3aacedc75c82d546dd1b90"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\release.py",
+      "bytes": 10324,
+      "sha256": "3a0823a77edfde1403d7114d3aaf608a92b399346ae610d4d588a98a8239a28f",
+      "claimed": "3a0823a77edfde1403d7114d3aaf608a92b399346ae610d4d588a98a8239a28f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\authoring\\semantics.py",
+      "bytes": 12888,
+      "sha256": "dc48ed563f0cb486319f8d1ce5c21b1b48ad9ed9b52137b76d41f1a15446e594",
+      "claimed": "dc48ed563f0cb486319f8d1ce5c21b1b48ad9ed9b52137b76d41f1a15446e594"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\controls\\axial-bicipital-intertubercular-groove.10d",
+      "bytes": 116096,
+      "sha256": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8",
+      "claimed": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\controls\\coronal-scapulo-humeral-girdle.10d",
+      "bytes": 86592,
+      "sha256": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689",
+      "claimed": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\controls\\sagittal-glenoid-olecranon-fossa.10d",
+      "bytes": 98624,
+      "sha256": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a",
+      "claimed": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\evidence\\direct-primary-cut-replay.json",
+      "bytes": 2384,
+      "sha256": "38a9dfb799bd976033d31372800ebe6df3b57b3b2f50216922c2da5b9375f903",
+      "claimed": "38a9dfb799bd976033d31372800ebe6df3b57b3b2f50216922c2da5b9375f903"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\evidence\\native-geometry-proof.json",
+      "bytes": 23543,
+      "sha256": "d661b3fe27643b2c8f46639d2900e17680abc388160e1d4d1140b36a86990cb3",
+      "claimed": "d661b3fe27643b2c8f46639d2900e17680abc388160e1d4d1140b36a86990cb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\evidence\\native-motion-proof.json",
+      "bytes": 6749,
+      "sha256": "8b70e9b369e1b336f38044baf659b3c6ee5ee5af977f818ad38b8331a5228773",
+      "claimed": "8b70e9b369e1b336f38044baf659b3c6ee5ee5af977f818ad38b8331a5228773"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\evidence\\primary-rig-bone-metadata.json",
+      "bytes": 3344,
+      "sha256": "713366c6f8657a4987de86bddcef3ac6dba041593721904e4be7460d6d7ef567",
+      "claimed": "713366c6f8657a4987de86bddcef3ac6dba041593721904e4be7460d6d7ef567"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 841920,
+      "sha256": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91",
+      "claimed": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.sdfb",
+      "bytes": 746560,
+      "sha256": "5faef95a885c53f47f815e670a46f0cbd61a7a480d74407603992378ce346c22",
+      "claimed": "5faef95a885c53f47f815e670a46f0cbd61a7a480d74407603992378ce346c22"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\open-subacromial-arch-window.10d",
+      "bytes": 440640,
+      "sha256": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2",
+      "claimed": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\open-subacromial-arch-window.sdfb",
+      "bytes": 308800,
+      "sha256": "a4488734a4ce1da0907408cc75c25427c6c095ce361ff5a9618ec05a5d84f636",
+      "claimed": "a4488734a4ce1da0907408cc75c25427c6c095ce361ff5a9618ec05a5d84f636"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.10d",
+      "bytes": 655104,
+      "sha256": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122",
+      "claimed": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.sdfb",
+      "bytes": 448192,
+      "sha256": "e6350a04a0528b95be5c65794eb8716979dc8b661cca56fa895662bad08988ed",
+      "claimed": "e6350a04a0528b95be5c65794eb8716979dc8b661cca56fa895662bad08988ed"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\history\\prior-rigged-primary.10d",
+      "bytes": 470656,
+      "sha256": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67",
+      "claimed": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\open-arch-trials\\axial-open-arch-y103mm.json",
+      "bytes": 965,
+      "sha256": "c5b6a10c1dad46dc15a2fd93b41f2b660bc37b02c210ff098b6fce87ef9039bf",
+      "claimed": "c5b6a10c1dad46dc15a2fd93b41f2b660bc37b02c210ff098b6fce87ef9039bf"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\open-arch-trials\\coronal-open-arch-z4p1mm.json",
+      "bytes": 966,
+      "sha256": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae",
+      "claimed": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\open-arch-trials\\sagittal-open-arch-x50mm.json",
+      "bytes": 965,
+      "sha256": "ed459f14f6727996d70be8828c0ecfad9df771e12219ef03d889ce92279f8cf6",
+      "claimed": "ed459f14f6727996d70be8828c0ecfad9df771e12219ef03d889ce92279f8cf6"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\rights\\authorship.n3",
+      "bytes": 686,
+      "sha256": "3cc540ace7515f252ab734984875dacd9cfcd578ed88d965f04246f1a0dfa2be",
+      "claimed": "3cc540ace7515f252ab734984875dacd9cfcd578ed88d965f04246f1a0dfa2be"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\sections\\axial-bicipital-intertubercular-groove.json",
+      "bytes": 1297,
+      "sha256": "9862e82891b59a22964c7a8898bcfc7aee8865c97c27029ae882883fe5a774aa",
+      "claimed": "9862e82891b59a22964c7a8898bcfc7aee8865c97c27029ae882883fe5a774aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1294,
+      "sha256": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa",
+      "claimed": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\sections\\sagittal-offset-22p8mm-humeral-medullary-canal.json",
+      "bytes": 1298,
+      "sha256": "aa5a0a7ee5edfdf90a7e18f35843fed6ed8191723fd1e91058f17234c1810575",
+      "claimed": "aa5a0a7ee5edfdf90a7e18f35843fed6ed8191723fd1e91058f17234c1810575"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\sections\\sagittal-offset-22p8mm-primary-medullary-canal.json",
+      "bytes": 1288,
+      "sha256": "ebb14bd2c497dabcad68c013fcd56a2eecb1e2475d617d2d19c6b8aa240b391b",
+      "claimed": "ebb14bd2c497dabcad68c013fcd56a2eecb1e2475d617d2d19c6b8aa240b391b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946",
+      "claimed": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\whole\\exact-references\\axial-bicipital-intertubercular-groove.json",
+      "bytes": 1286,
+      "sha256": "f5c5b24b24f053f7a63f2a849bdcb72e632afee67e5972723957bc74f53e8e50",
+      "claimed": "f5c5b24b24f053f7a63f2a849bdcb72e632afee67e5972723957bc74f53e8e50"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\whole\\exact-references\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1282,
+      "sha256": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2",
+      "claimed": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\whole\\exact-references\\sagittal-glenoid-olecranon-fossa.json",
+      "bytes": 963,
+      "sha256": "df879c3702b355ed8eb9a1297e1f4513a02fc9c0b64eec8fb696ee489def2b53",
+      "claimed": "df879c3702b355ed8eb9a1297e1f4513a02fc9c0b64eec8fb696ee489def2b53"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-early-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd",
+      "claimed": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-early-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f",
+      "claimed": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-early-elevation\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740",
+      "claimed": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-early-elevation\\scapula.10d",
+      "bytes": 86528,
+      "sha256": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351",
+      "claimed": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-later-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe",
+      "claimed": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-later-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27",
+      "claimed": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-later-elevation\\humerus.10d",
+      "bytes": 93824,
+      "sha256": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89",
+      "claimed": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\motion\\pose-later-elevation\\scapula.10d",
+      "bytes": 85952,
+      "sha256": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9",
+      "claimed": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\history\\original-direct-primary-probes\\axial-midshaft-y-minus-90mm-primary-medullary-canal.json",
+      "bytes": 1279,
+      "sha256": "405589ff112254f444f5f2508e03760efe3750c1e5982e8ff8c5c6978263bc5d",
+      "claimed": "405589ff112254f444f5f2508e03760efe3750c1e5982e8ff8c5c6978263bc5d"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\history\\original-direct-primary-probes\\coronal-offset-z2mm-primary-medullary-canal.json",
+      "bytes": 1284,
+      "sha256": "3a9acf9507996bdd7d77f98a062bb5c5dd30eade09b3d43de0d6e673fdedc330",
+      "claimed": "3a9acf9507996bdd7d77f98a062bb5c5dd30eade09b3d43de0d6e673fdedc330"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\history\\original-direct-primary-probes\\sagittal-oblique-3deg-primary-medullary-canal.json",
+      "bytes": 1304,
+      "sha256": "e05700bca83ab8afb5f03c2c76b8888c210d8a86f8b4eee99bc6687000894ee3",
+      "claimed": "e05700bca83ab8afb5f03c2c76b8888c210d8a86f8b4eee99bc6687000894ee3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\export\\history\\original-direct-primary-probes\\sagittal-offset-22p8mm-primary-medullary-canal.json",
+      "bytes": 1288,
+      "sha256": "3f3dc276d388866abed7eaa125122ababb9cd0014fc21e197f2f7821cb632eb1",
+      "claimed": "3f3dc276d388866abed7eaa125122ababb9cd0014fc21e197f2f7821cb632eb1"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\selection.json",
+      "bytes": 6981,
+      "sha256": "bc782aa599a22f04e9f04c5e44d489b7a22925d23122cd3572ca577c30184b21",
+      "claimed": "bc782aa599a22f04e9f04c5e44d489b7a22925d23122cd3572ca577c30184b21"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native-motion-proof.json",
+      "bytes": 6749,
+      "sha256": "8b70e9b369e1b336f38044baf659b3c6ee5ee5af977f818ad38b8331a5228773",
+      "claimed": "8b70e9b369e1b336f38044baf659b3c6ee5ee5af977f818ad38b8331a5228773"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native-geometry-proof.json",
+      "bytes": 23543,
+      "sha256": "d661b3fe27643b2c8f46639d2900e17680abc388160e1d4d1140b36a86990cb3",
+      "claimed": "d661b3fe27643b2c8f46639d2900e17680abc388160e1d4d1140b36a86990cb3"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\prior-to-osteological-amendment\\selection.json",
+      "bytes": 6428,
+      "sha256": "7aa5e08ae88855c07176f6c1a0e94a5f7ec84c782afe76d1bfce1805e6748bd8",
+      "claimed": "7aa5e08ae88855c07176f6c1a0e94a5f7ec84c782afe76d1bfce1805e6748bd8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict-members.json",
+      "bytes": 11043,
+      "sha256": "84c2efc4ed3ad80620d77aee6df71b0b554417bf5e71ff22471f764a6f44c846",
+      "claimed": "84c2efc4ed3ad80620d77aee6df71b0b554417bf5e71ff22471f764a6f44c846"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\marrow-primary-regenerated\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "833edfff394549c159a391cab38fd0d7d1dcf76d3a638fe10924200d08762e63",
+      "claimed": "833edfff394549c159a391cab38fd0d7d1dcf76d3a638fe10924200d08762e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\marrow-primary-regenerated\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.sdfb",
+      "bytes": 259264,
+      "sha256": "365b618ed68bdbab3cf363f685c8b4301c9b631d8628b0c455ded2aa4a3e689b",
+      "claimed": "365b618ed68bdbab3cf363f685c8b4301c9b631d8628b0c455ded2aa4a3e689b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\direct-primary-marrow-final\\export\\direct-primary\\sagittal-offset-22p8mm-primary-medullary-canal.json",
+      "bytes": 1288,
+      "sha256": "ebb14bd2c497dabcad68c013fcd56a2eecb1e2475d617d2d19c6b8aa240b391b",
+      "claimed": "ebb14bd2c497dabcad68c013fcd56a2eecb1e2475d617d2d19c6b8aa240b391b"
+    }
+  ],
+  "discovered": [
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.hmc",
+      "bytes": 18040976,
+      "sha256": "0b9886ca9112941c575745572f5be8a7675efce53dbb5c60db5572f979990191"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\arch\\native.hmc",
+      "bytes": 1500812,
+      "sha256": "774f5cd9a04886d2ff86e91bd13535777c84ad957c35145a5adee382f988957b"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\arch-window\\native.hmc",
+      "bytes": 1014543,
+      "sha256": "1d5a8069973bef450d94185d9f4e730e76f13e1cc2a5329c27c2168f33e4a7fe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\direct-primary-marrow-final\\native.hmc",
+      "bytes": 493159,
+      "sha256": "b8924c16b20957602d02c210cd945c1349048fbb80f59917f8f5e1b25620d647"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\native.hmc",
+      "bytes": 1148886,
+      "sha256": "9a3821e397eea46e1b5370a727fc1c43227b03896a1aa5696799ae2c14a7c83f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\marrow-primary-regenerated\\native.hmc",
+      "bytes": 1599961,
+      "sha256": "71e698ea58ebd9d5dfbecfe874817ac8910c90ee2683af7ebef610df67f9e8ac"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla\\native.hmc",
+      "bytes": 1788736,
+      "sha256": "25bb06ff9569a0d01c5858a4d96767f38354f713eab770cada33082d59265bcd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla-quick\\native.hmc",
+      "bytes": 793416,
+      "sha256": "43b4c9f3f7bec15991664a16bf0a204460e7bd4792dfe6734a0e1b8d14a75489"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-early-elevation\\pose.hmc",
+      "bytes": 884307,
+      "sha256": "f63eb432f284234707d2f583f758b6226b3c3cc45f08bd11e68425ec747dc091"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-later-elevation\\pose.hmc",
+      "bytes": 876119,
+      "sha256": "86c4d0eb695805c139eb2bf8def821def2bfb29aec9495ad13274867d7963e78"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-fixed\\native.hmc",
+      "bytes": 1613488,
+      "sha256": "cab36d985ea8dba962df8feabdc6b58c00becac51b333ae631cc96ca8365607c"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-marrow-trials\\native.hmc",
+      "bytes": 506698,
+      "sha256": "403c9a63b7abd8586ba0da3ecfa2fb64d93c494b46d49f3b3d98f633c599a078"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.hmc",
+      "bytes": 18040976,
+      "sha256": "0b9886ca9112941c575745572f5be8a7675efce53dbb5c60db5572f979990191"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-fixed\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-fixed\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-later-elevation\\export\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-later-elevation\\export\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-later-elevation\\export\\humerus.10d",
+      "bytes": 93824,
+      "sha256": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-later-elevation\\export\\scapula.10d",
+      "bytes": 85952,
+      "sha256": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-early-elevation\\export\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-early-elevation\\export\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-early-elevation\\export\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\pose-early-elevation\\export\\scapula.10d",
+      "bytes": 86528,
+      "sha256": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla-quick\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 344256,
+      "sha256": "78c83da7f6f33a28449cbf46c4296f377d2bacc4dc73852bcf93cd18954dab99"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 841920,
+      "sha256": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\marrow-primary-regenerated\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\all-bones.10d",
+      "bytes": 205888,
+      "sha256": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\clavicle.10d",
+      "bytes": 34240,
+      "sha256": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\scapula.10d",
+      "bytes": 86464,
+      "sha256": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\controls\\axial-bicipital-intertubercular-groove.10d",
+      "bytes": 116096,
+      "sha256": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\controls\\coronal-scapulo-humeral-girdle.10d",
+      "bytes": 86592,
+      "sha256": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\geometry\\export\\controls\\sagittal-glenoid-olecranon-fossa.10d",
+      "bytes": 98624,
+      "sha256": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\arch-window\\export\\fields\\open-subacromial-arch-window.10d",
+      "bytes": 440640,
+      "sha256": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\arch\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.10d",
+      "bytes": 655104,
+      "sha256": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "833edfff394549c159a391cab38fd0d7d1dcf76d3a638fe10924200d08762e63"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\anatomy\\all-bones.10d",
+      "bytes": 205888,
+      "sha256": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\anatomy\\clavicle.10d",
+      "bytes": 34240,
+      "sha256": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\anatomy\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\anatomy\\scapula.10d",
+      "bytes": 86464,
+      "sha256": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\controls\\axial-bicipital-intertubercular-groove.10d",
+      "bytes": 116096,
+      "sha256": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\controls\\coronal-scapulo-humeral-girdle.10d",
+      "bytes": 86592,
+      "sha256": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\controls\\sagittal-glenoid-olecranon-fossa.10d",
+      "bytes": 98624,
+      "sha256": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 841920,
+      "sha256": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\fields\\open-subacromial-arch-window.10d",
+      "bytes": 440640,
+      "sha256": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.10d",
+      "bytes": 655104,
+      "sha256": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\history\\prior-rigged-primary.10d",
+      "bytes": 470656,
+      "sha256": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-early-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-early-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-early-elevation\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-early-elevation\\scapula.10d",
+      "bytes": 86528,
+      "sha256": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-later-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-later-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-later-elevation\\humerus.10d",
+      "bytes": 93824,
+      "sha256": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\motion\\pose-later-elevation\\scapula.10d",
+      "bytes": 85952,
+      "sha256": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.10d",
+      "bytes": 470656,
+      "sha256": "dc068f29190c2c41b7fec9fcb33288e3d81913b9495791296159fcbbd51ddf67"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\anatomy\\all-bones.10d",
+      "bytes": 205888,
+      "sha256": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\anatomy\\clavicle.10d",
+      "bytes": 34240,
+      "sha256": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\anatomy\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\anatomy\\scapula.10d",
+      "bytes": 86464,
+      "sha256": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\controls\\axial-bicipital-intertubercular-groove.10d",
+      "bytes": 116096,
+      "sha256": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\controls\\coronal-scapulo-humeral-girdle.10d",
+      "bytes": 86592,
+      "sha256": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\controls\\sagittal-glenoid-olecranon-fossa.10d",
+      "bytes": 98624,
+      "sha256": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 841920,
+      "sha256": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\fields\\open-subacromial-arch-window.10d",
+      "bytes": 440640,
+      "sha256": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.10d",
+      "bytes": 655104,
+      "sha256": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-early-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-early-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-early-elevation\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-early-elevation\\scapula.10d",
+      "bytes": 86528,
+      "sha256": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-later-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-later-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-later-elevation\\humerus.10d",
+      "bytes": 93824,
+      "sha256": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\motion\\pose-later-elevation\\scapula.10d",
+      "bytes": 85952,
+      "sha256": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\anatomy\\all-bones.10d",
+      "bytes": 205888,
+      "sha256": "6f2f44f0e973622febee93ee2f128a45d650d61fed31bb73992e926c0ca1d0de"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\anatomy\\clavicle.10d",
+      "bytes": 34240,
+      "sha256": "c2156b3beb8a6ce53280964b659b01ae1adeb3e3149fdb0f83b61abe7f8a2f15"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\anatomy\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "187eac3e2c3df88800d795d74e25545629761b96a27557c88decb352083b58e7"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\anatomy\\scapula.10d",
+      "bytes": 86464,
+      "sha256": "d96ae5b7ae507fab7a098ef46c55542eede2fed05cdbdeb59294e739e2af047f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\controls\\axial-bicipital-intertubercular-groove.10d",
+      "bytes": 116096,
+      "sha256": "2fc0aa1b9bcc93a091e79342e14995928196c651cd921a345d356a33bca0ddb8"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\controls\\coronal-scapulo-humeral-girdle.10d",
+      "bytes": 86592,
+      "sha256": "9ddd01eecf0663ccfa0b044d80db0b600b7a2c9cda27075857ae0768a5779689"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\controls\\sagittal-glenoid-olecranon-fossa.10d",
+      "bytes": 98624,
+      "sha256": "99d3e5a25c7ce8793b09a7bb6aea05304e2898ecca4521dd67d30fc39f527a6a"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\fields\\humeral-medullary-diaphyseal-canal-lumen.10d",
+      "bytes": 841920,
+      "sha256": "9e14491b9c3d00f7d6d61793dc02ad9f2906d247babf8ac16bc4201a31ad5e91"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\fields\\open-subacromial-arch-window.10d",
+      "bytes": 440640,
+      "sha256": "c0a3b444ecf859fe4fd4e19b09ac3d99e10eaaeaa9647d6294ac6404067737b2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\fields\\supraglenoid-subacromial-osseous-arch-cavity.10d",
+      "bytes": 655104,
+      "sha256": "5a1163e686b5ee3ba30df26e5c6575a87cf56ad877c796c6b52ea0ef7a6d5122"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\whole\\primary-unrigged.10d",
+      "bytes": 466176,
+      "sha256": "438375c7e5dbac0765e250887e0617574b263fe83c615dc8a105f4a8c432a946"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-early-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "f73a0be73b8a144c7fd87f11f9e8e8737b13f9b321b2742335f369ad5729b2fd"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-early-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "b2f494bc23109b8ab1bc15e6621121bfd727e8968b62a5a134553acaee76b33f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-early-elevation\\humerus.10d",
+      "bytes": 94336,
+      "sha256": "f8462f3a3a6991040a06b30231144dca4f1f54e6e7a408dc0a59354fd2ccf740"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-early-elevation\\scapula.10d",
+      "bytes": 86528,
+      "sha256": "76f218aa4bfb6ad663ffb5c1428aea44bc3e2b8bc0a75ada493284735ef91351"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-later-elevation\\all-bones.10d",
+      "bytes": 205120,
+      "sha256": "e81be510d3db7c106531a18a66ce823fe5f99ed230720862ff4870df9ecf2cbe"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-later-elevation\\clavicle.10d",
+      "bytes": 34304,
+      "sha256": "f8ddc814714ac6577e5812f26699761c0388e5b3ed6ac4001c516384d34b7d27"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-later-elevation\\humerus.10d",
+      "bytes": 93824,
+      "sha256": "cff1600da143d6fa52c9aa1436931c0996f0904e58a1555cbaad507761f0fe89"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\motion\\pose-later-elevation\\scapula.10d",
+      "bytes": 85952,
+      "sha256": "c810f61e458f92319b429674e1cb74510087bacf59875491a7f374bd3b81afe9"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical\\element.q42",
+      "bytes": 7176,
+      "sha256": "679fea6b6ccc850e3079cb1425839eac8aa18f1daf69bbc1371c999cbefde150"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 7176,
+      "sha256": "24b584ff077425f49ca7322a9a401ba2723aff613ca6c3957650e150289f5e26"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\element.q42",
+      "bytes": 7176,
+      "sha256": "a8e1aac564c7330a8e40f56925d1f5bd558d0012c356a44f421558304e367c8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 7176,
+      "sha256": "03db954fb408803af956e2ffebc0df11f4a8645af52c82aab2ee7fe008874b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\element.q42",
+      "bytes": 9454,
+      "sha256": "7d5bdedc05fb50030584db1e246f8ddeb026a74f13b861185ff368013b3c9e62"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 9454,
+      "sha256": "43c2619d4fa3f491c2668a12c101e2a9a5be96cdbaac7a5a8d458a0eb060f108"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\element.q42",
+      "bytes": 7176,
+      "sha256": "a8e1aac564c7330a8e40f56925d1f5bd558d0012c356a44f421558304e367c8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 7176,
+      "sha256": "03db954fb408803af956e2ffebc0df11f4a8645af52c82aab2ee7fe008874b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\element.q42",
+      "bytes": 7176,
+      "sha256": "a8e1aac564c7330a8e40f56925d1f5bd558d0012c356a44f421558304e367c8f"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2.q42",
+      "bytes": 7176,
+      "sha256": "03db954fb408803af956e2ffebc0df11f4a8645af52c82aab2ee7fe008874b64"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-marrow-trials\\export\\direct-primary\\coronal-offset-z2mm-primary-medullary-canal.json",
+      "bytes": 1284,
+      "sha256": "3a9acf9507996bdd7d77f98a062bb5c5dd30eade09b3d43de0d6e673fdedc330"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\primary-fixed\\export\\whole\\exact-references\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1282,
+      "sha256": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla-quick\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1289,
+      "sha256": "6625f24862e7ccfaa0f7f770f803d261890e0ce5fc20e596cd35aa0ea1030ce2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\medulla\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1294,
+      "sha256": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\native\\arch-window\\export\\open-arch-trials\\coronal-open-arch-z4p1mm.json",
+      "bytes": 966,
+      "sha256": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\open-arch-trials\\coronal-open-arch-z4p1mm.json",
+      "bytes": 966,
+      "sha256": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1294,
+      "sha256": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\whole\\exact-references\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1282,
+      "sha256": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-marrow-v2\\strict\\export\\history\\original-direct-primary-probes\\coronal-offset-z2mm-primary-medullary-canal.json",
+      "bytes": 1284,
+      "sha256": "3a9acf9507996bdd7d77f98a062bb5c5dd30eade09b3d43de0d6e673fdedc330"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\open-arch-trials\\coronal-open-arch-z4p1mm.json",
+      "bytes": 966,
+      "sha256": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1294,
+      "sha256": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\strict\\export\\whole\\exact-references\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1282,
+      "sha256": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\open-arch-trials\\coronal-open-arch-z4p1mm.json",
+      "bytes": 966,
+      "sha256": "2d54a9000b588a724946b666f2e1abe45513d5a70139fb0fb724f0683f187bae"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\sections\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1294,
+      "sha256": "1c04fe0afda4d46d13cb08d9b375b37ee805ab07063e747d2126192e253773aa"
+    },
+    {
+      "path": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2\\canonical-final\\export\\whole\\exact-references\\coronal-scapulo-humeral-girdle.json",
+      "bytes": 1282,
+      "sha256": "1f52cf807399d35d8b0d6a997bc1636f6e25bbd51340880332f8fe0efd7c47d2"
+    }
+  ],
+  "mismatches": [],
+  "verdict": "MATCH",
+  "copyright": "Copyright (c) 2026 Timothy Charles Holborn",
+  "license": "CC BY-NC-ND 4.0",
+  "licenseUrl": "https://creativecommons.org/licenses/by-nc-nd/4.0/"
+}

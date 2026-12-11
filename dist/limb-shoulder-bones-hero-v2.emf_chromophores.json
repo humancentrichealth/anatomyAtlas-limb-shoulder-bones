@@ -1,0 +1,38 @@
+{
+  "schema": "humancentrichealth.emf-chromophore-fit/v4",
+  "slug": "clavicle_bone",
+  "tissue_profile": "skeletal",
+  "surface_rgba_textures_stored": 0,
+  "emf_field_kind": "0x0100",
+  "spectral_domain_nm": [
+    380.0,
+    780.0
+  ],
+  "observed_d65_reference_stats": {
+    "mean_srgb_for_jakob_uplift_only": [
+      0.7258,
+      0.6644,
+      0.5634
+    ],
+    "p10_srgb": [
+      0.4667,
+      0.3961,
+      0.298
+    ],
+    "p90_srgb": [
+      0.9216,
+      0.8745,
+      0.7882
+    ]
+  },
+  "chromophore_volume_fractions": {
+    "oxyhemoglobin_fraction": 0.1847,
+    "deoxyhemoglobin_fraction": 0.0276,
+    "bilirubin_biliverdin_fraction": 0.0397,
+    "hydroxyapatite_mineral_fraction": 0.5898,
+    "melanin_lipofuscin_fraction": 0.096,
+    "water_collagen_scattering_fraction": 0.4149
+  },
+  "optical_ior": 1.56,
+  "subsurface_mean_free_path_mm": 0.85
+}

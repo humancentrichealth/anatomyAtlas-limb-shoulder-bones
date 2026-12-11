@@ -1,0 +1,9 @@
+{
+  "job": "LIMB-SHOULDER-BONES",
+  "assetId": "urn:qualia:anatomy:medical-atlas:limb:adult-reference:female-right-clavicle-scapula-glenoid-acromion-coracoid-and-complete-humerus-shaft-condyles-skl2:r2",
+  "status": "reviewed-engineering-representative",
+  "clinicalRelease": "held-pending-qualified-review",
+  "scope": "Full synthetic adult female right clavicle, scapula and humerus in a common articulated reference frame. The humeral medullary canal and open subacromial arch have separately registered native signed evidence. The primary sagittal medullary cut is verified directly on the canonical 56-brick leaf.",
+  "openScope": "Morphological engineering and small prescribed rigid motions. Measurements pertain to the synthetic specimen. The subacromial osseous interval is open and has no closed sectional lumen, bursal capsule or simulated flow. Population calibration, dynamic loaded contact, patient-specific kinematics, live visitor qualification and clinical approval remain open. Marrow normally occupies the osteological canal. The added SKL2 densities are fictional teaching values with no patient inference.",
+  "sourceWaveDir": "C:\\github\\synth\\production\\anatomy-wave73\\limb-shoulder-girdle-humerus-r2"
+}
